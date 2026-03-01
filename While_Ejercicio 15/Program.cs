@@ -1,1 +1,1 @@
-﻿Console.WriteLine("");
+﻿Console.WriteLine("suma del 1 al 100");
